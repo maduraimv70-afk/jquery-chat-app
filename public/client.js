@@ -24,7 +24,7 @@ $(function(){
   }
 
   // connection status
-  socket.on('connect', () => { $status.text('Connected'); });
+  socket.on('connect', () => { $status.text('Connect Venkatesh'); });
   socket.on('disconnect', () => { $status.text('Disconnected'); });
 
   // history (array of messages)
